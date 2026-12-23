@@ -7,7 +7,7 @@
 
 
 local PLACE_ID_MM2 = 142823291
-local SCRIPT_URL = "https://raw.githubusercontent.com/500goon/lol/main/murder%20mystery.lua"
+local SCRIPT_URL = "https://raw.githubusercontent.com/500goon/main-stuff/refs/heads/main/mm2%20.lua"
 
 if game.PlaceId == PLACE_ID_MM2 then
     loadstring(game:HttpGet(SCRIPT_URL))()
