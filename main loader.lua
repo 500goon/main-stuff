@@ -2,7 +2,7 @@
 
 
 
--- loadstring(game:HttpGet("https://raw.githubusercontent.com/500goon/loader-stuff-xd/main/loader.lua"))()
+-- loadstring(game:HttpGet("https://raw.githubusercontent.com/500goon/main-stuff/refs/heads/main/main%20loader.lua"))()
 
 
 
